@@ -1,0 +1,116 @@
+
+/* Production hardening + smoothness + high-res text (no visual redesign).
+   Kept separate from custom.css, which build.py regenerates from the
+   Stitch export on every build. */
+html { scroll-behavior: smooth; }
+section[id], footer[id] { scroll-margin-top: 5rem; }
+:focus-visible {
+  outline: 2px solid #E879F9;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+dialog::backdrop { background: rgba(0, 0, 0, 0.8); backdrop-filter: blur(4px); }
+
+/* Smoothness: transforms are eased in JS every frame, so CSS must not
+   transition them too (that double-smoothing is what causes jitter). */
+.scroll-zoom-section {
+  transition: none;
+  transform-origin: center center;
+  backface-visibility: hidden;
+  transform: translateZ(0);
+}
+#hero-3d-bust, [data-marquee] {
+  will-change: transform;
+  backface-visibility: hidden;
+}
+header { transform: translateZ(0); }
+.branding-extra-grid { will-change: grid-template-rows, opacity; }
+img { -webkit-user-drag: none; }
+
+/* High-resolution text rendering (same fonts, crisper rasterisation) */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  font-kerning: normal;
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
+  font-synthesis: none; /* never fake a weight: real 400-800 files are loaded */
+}
+h1, h2, h3, .text-metallic {
+  text-rendering: optimizeLegibility;
+  font-kerning: normal;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .scroll-zoom-section { transition: none; }
+  #hero-3d-bust, [data-marquee] { will-change: auto; }
+}
+
+/* Clickable project images + high-res lightbox */
+img.zoomable { cursor: zoom-in; }
+img.zoomable:focus-visible { outline: 2px solid #E879F9; outline-offset: 3px; }
+#lightbox {
+  border: 1px solid #1E2430;
+  background: #0E1117;
+  color: #F3F4F6;
+  border-radius: 24px;
+  padding: 16px;
+  width: min(1100px, calc(100% - 2rem));
+  max-height: 92dvh;
+  margin: auto;
+}
+#lightbox::backdrop { background: rgba(0,0,0,.88); backdrop-filter: blur(6px); }
+#lightbox figure { margin: 0; display: flex; flex-direction: column; gap: 14px; }
+#lightbox img {
+  width: 100%;
+  max-height: calc(92dvh - 150px);
+  object-fit: contain;
+  border-radius: 16px;
+  background: #07090D;
+}
+.lb-bar { display: flex; align-items: center; gap: 12px; }
+.lb-meta { flex: 1; min-width: 0; }
+.lb-project {
+  font-size: 11px; letter-spacing: .18em; text-transform: uppercase;
+  color: #E879F9; font-weight: 700; margin: 0 0 2px;
+}
+.lb-caption { margin: 0; font-size: 15px; font-weight: 600; line-height: 1.4; }
+.lb-count { font-size: 12px; color: #9CA3AF; letter-spacing: .12em; white-space: nowrap; }
+.lb-btn {
+  flex: none; width: 44px; height: 44px; border-radius: 999px;
+  border: 1px solid #1E2430; background: #151A23; color: #F3F4F6;
+  display: grid; place-items: center; cursor: pointer;
+  transition: border-color .25s ease, background .25s ease;
+}
+.lb-btn:hover { border-color: rgba(232,121,249,.6); }
+.lb-btn:focus-visible { outline: 2px solid #E879F9; outline-offset: 3px; }
+@media (max-width: 640px) {
+  #lightbox { padding: 12px; border-radius: 20px; }
+  .lb-caption { font-size: 14px; }
+}
+
+/* Smoothness round 2 */
+.branding-expand-card, #exp-track article, #skills .grid > div {
+  contain: layout style paint;
+}
+dialog[open] { animation: dialog-in 320ms cubic-bezier(0.16, 1, 0.3, 1); }
+dialog[open]::backdrop { animation: backdrop-in 320ms ease; }
+@keyframes dialog-in {
+  from { opacity: 0; transform: translateY(14px) scale(0.985); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes backdrop-in { from { opacity: 0; } to { opacity: 1; } }
+#lb-image { transition: opacity 180ms ease; }
+.btn-violet-glow, .btn-outline-violet, .toggle-expand-btn, .open-project-btn {
+  transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 300ms ease, border-color 300ms ease, background-color 300ms ease;
+}
+.btn-violet-glow:active, .toggle-expand-btn:active { transform: scale(0.97); }
+@media (prefers-reduced-motion: reduce) {
+  dialog[open], dialog[open]::backdrop { animation: none; }
+}

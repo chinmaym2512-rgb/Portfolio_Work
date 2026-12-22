@@ -1,0 +1,158 @@
+.material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    .font-syne {
+      font-family: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-grid-bg {
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+      background-size: 64px 64px;
+    }
+
+    .scroll-zoom-section {
+      transition: transform 260ms cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: transform;
+      transform-origin: center center;
+    }
+
+    .display-3d-hero {
+      font-size: clamp(2.25rem, 9vw, 8.25rem);
+      line-height: 0.98;
+    }
+    .display-3d-section {
+      font-size: clamp(2.15rem, 7.2vw, 5.5rem);
+      line-height: 1.05;
+    }
+    .display-3d-footer {
+      font-size: clamp(1.75rem, 4.4vw, 3.6rem);
+      line-height: 1.08;
+    }
+    .num-3d-lg {
+      font-size: clamp(2.25rem, 4.5vw, 4.5rem);
+      line-height: 1.05;
+    }
+    .num-3d-md {
+      font-size: clamp(2.15rem, 4vw, 3.75rem);
+      line-height: 1.05;
+    }
+
+    .text-metallic {
+      background: linear-gradient(180deg, #F8FAFC 0%, #9CA3AF 52%, #1F2937 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .text-violet-accent {
+      color: #E879F9;
+    }
+
+    .btn-violet-glow {
+      background: linear-gradient(135deg, #5B21B6 0%, #9333EA 50%, #C026D3 100%);
+      box-shadow: 0 0 28px rgba(168, 85, 247, 0.45), inset 0 1px 1px rgba(255, 255, 255, 0.35);
+      border: 1.5px solid rgba(233, 213, 255, 0.55);
+    }
+    .btn-violet-glow:hover {
+      box-shadow: 0 0 38px rgba(192, 38, 211, 0.65), inset 0 1px 1px rgba(255, 255, 255, 0.5);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline-violet:hover {
+      border-color: #C026D3;
+      color: #E879F9;
+    }
+
+    .avatar-3d-mask {
+      -webkit-mask-image: linear-gradient(to bottom, black 55%, rgba(0, 0, 0, 0.72) 76%, transparent 100%);
+      mask-image: linear-gradient(to bottom, black 55%, rgba(0, 0, 0, 0.72) 76%, transparent 100%);
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-10px) rotate(2deg); }
+    }
+    .float-3d-a { animation: floatSlow 5.5s ease-in-out infinite; }
+    .float-3d-b { animation: floatSlow 6.5s ease-in-out 1.2s infinite; }
+
+    .branding-expand-card {
+      transition: transform 950ms cubic-bezier(0.16, 1, 0.3, 1), border-color 800ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 950ms cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: transform;
+    }
+    @media (hover: hover) {
+      .branding-expand-card:hover {
+        transform: scale(1.015);
+        border-color: rgba(192, 38, 211, 0.55);
+        box-shadow: 0 24px 64px rgba(147, 51, 234, 0.18);
+      }
+      .branding-expand-card:hover .branding-extra-grid {
+        grid-template-rows: 1fr;
+        opacity: 1;
+        margin-top: 1rem;
+        transform: translateY(0);
+      }
+    }
+    .branding-expand-card.is-expanded,
+    .branding-expand-card:focus-within {
+      border-color: rgba(192, 38, 211, 0.55);
+      box-shadow: 0 24px 64px rgba(147, 51, 234, 0.18);
+    }
+    .branding-extra-grid {
+      display: grid;
+      grid-template-rows: 0fr;
+      opacity: 0;
+      margin-top: 0;
+      transform: translateY(-6px);
+      transition: grid-template-rows 950ms cubic-bezier(0.16, 1, 0.3, 1), opacity 800ms cubic-bezier(0.16, 1, 0.3, 1), margin-top 950ms cubic-bezier(0.16, 1, 0.3, 1), transform 950ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .branding-extra-grid > div {
+      min-height: 0;
+      overflow: hidden;
+    }
+    .branding-expand-card.is-expanded .branding-extra-grid,
+    .branding-expand-card:focus-within .branding-extra-grid {
+      grid-template-rows: 1fr;
+      opacity: 1;
+      margin-top: 1rem;
+      transform: translateY(0);
+    }
+
+    .inquiry-field {
+      transition: border-color 250ms ease, box-shadow 250ms ease;
+    }
+    .inquiry-field:focus {
+      outline: none;
+      border-color: rgba(192, 38, 211, 0.7);
+      box-shadow: 0 0 0 3px rgba(147, 51, 234, 0.22);
+    }
+
+    .story-scroll-track {
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      scroll-behavior: smooth;
+    }
+    .story-scroll-track::-webkit-scrollbar {
+      display: none;
+    }
+    .wave-node-dot {
+      box-shadow: 0 0 18px rgba(232, 121, 249, 0.65);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .float-3d-a, .float-3d-b { animation: none; }
+      .branding-expand-card, .branding-extra-grid { transition: none; }
+      .story-scroll-track { scroll-behavior: auto; }
+    }

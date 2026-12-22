@@ -1,0 +1,921 @@
+<!-- Chinmay Mandawat — 3D Creative Portfolio (production build from Google Stitch exports) -->
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chinmay Mandawat — 3D Creative Portfolio</title>
+  <meta name="description" content="Chinmay Mandawat is a multidisciplinary designer crafting brand identity, UI/UX, motion and enterprise design systems.">
+  <meta name="theme-color" content="#07090D">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Chinmay Mandawat — 3D Creative Portfolio">
+  <meta property="og:description" content="Brand identity, UI/UX, motion and enterprise systems by Chinmay Mandawat.">
+  <meta property="og:image" content="assets/images/chinmay-portrait.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%239333EA'/%3E%3Cstop offset='1' stop-color='%23C026D3'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%2307090D'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' fill='url(%23g)' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/space-grotesk-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/material-symbols-outlined.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/images/chinmay-portrait.webp" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head><body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-sky-blue selection:text-obsidian">
+
+  <div class="min-h-screen flex flex-col relative overflow-x-clip">
+
+    <!-- TOP NAVIGATION -->
+    <header class="sticky top-0 z-50 bg-dark-surface/85 backdrop-blur-md border-b border-dark-outline/50 sm:border-b-0">
+      <nav aria-label="Primary Navigation" class="max-w-6xl mx-auto px-gutter-md sm:px-gutter-lg h-16 sm:h-20 flex items-center justify-between gap-gutter-md">
+        <a href="#hero" class="sm:hidden font-syne font-bold text-title-md tracking-tight text-dark-on-surface uppercase">CHINMAY</a>
+        <button id="mobile-menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="sm:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-dark-outline bg-dark-surface-container text-dark-on-surface">
+          <span id="mobile-menu-icon" class="material-symbols-outlined text-title-md">menu</span>
+        </button>
+
+        <div class="hidden sm:flex items-center justify-between w-full gap-gutter-md">
+          <a href="#about" class="font-label text-label-mono text-dark-on-surface-variant hover:text-dark-on-surface uppercase tracking-widest transition-colors">ABOUT</a>
+          <a href="#services" class="font-label text-label-mono text-dark-on-surface-variant hover:text-dark-on-surface uppercase tracking-widest transition-colors">SERVICES</a>
+          <a href="#projects" class="font-label text-label-mono text-dark-on-surface-variant hover:text-dark-on-surface uppercase tracking-widest transition-colors">PROJECTS</a>
+          <a href="#contact" class="font-label text-label-mono text-dark-on-surface-variant hover:text-dark-on-surface uppercase tracking-widest transition-colors">CONTACT</a>
+        </div>
+      </nav>
+      <div id="mobile-nav-drawer" class="hidden sm:hidden border-t border-dark-outline bg-dark-surface/95 backdrop-blur-md px-gutter-md py-4 flex-col gap-3">
+        <a href="#about" class="mobile-nav-link py-2 font-label text-label-mono text-dark-on-surface-variant hover:text-dark-on-surface uppercase tracking-widest">ABOUT</a>
+        <a href="#services" class="mobile-nav-link py-2 font-label text-label-mono text-dark-on-surface-variant hover:text-dark-on-surface uppercase tracking-widest">SERVICES</a>
+        <a href="#projects" class="mobile-nav-link py-2 font-label text-label-mono text-dark-on-surface-variant hover:text-dark-on-surface uppercase tracking-widest">PROJECTS</a>
+        <a href="#contact" class="mobile-nav-link py-2 font-label text-label-mono text-violet-accent uppercase tracking-widest">CONTACT</a>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- HERO SECTION -->
+      <section id="hero" class="relative bg-dark-surface hero-grid-bg scroll-zoom-section pt-6 pb-12 sm:pt-8 sm:pb-16 lg:pt-12 lg:pb-24 overflow-hidden">
+        <div class="max-w-6xl mx-auto px-gutter-md sm:px-gutter-lg flex flex-col items-center">
+          <div class="relative w-full flex flex-col items-center justify-center pt-2 sm:pt-4 lg:pt-8 pb-6 sm:pb-8">
+            <h1 class="font-syne font-bold uppercase text-center tracking-tight text-metallic select-none w-full display-3d-hero">
+              HI, I&#39;M CHINMAY
+            </h1>
+
+            <!-- Centered Low-Poly Faceted Vector Bust Overlapping Headline -->
+            <div id="hero-3d-bust" class="relative -mt-6 sm:-mt-14 lg:-mt-20 z-10 w-56 sm:w-80 lg:w-96 aspect-square flex items-center justify-center will-change-transform" style="transform: translate3d(0px, 0px, 0px) scale(1);">
+              <img fetchpriority="high" decoding="async" src="assets/images/chinmay-portrait.webp" width="768" height="1024" alt="Smiling, welcoming low-poly faceted geometric vector portrait of Chinmay Mandawat" class="w-full h-full object-contain avatar-3d-mask drop-shadow-[0_24px_48px_rgba(0,0,0,0.9)]">
+              <div aria-hidden="true" class="pointer-events-none absolute inset-x-0 bottom-0 h-24 sm:h-28 bg-gradient-to-t from-dark-surface via-dark-surface/65 to-transparent"></div>
+            </div>
+          </div>
+
+          <div class="w-full flex flex-col sm:flex-row items-center text-center sm:items-end sm:text-left justify-between gap-gutter-lg pt-2 sm:pt-4">
+            <p class="font-label text-label-mono text-dark-on-surface uppercase max-w-xs leading-relaxed tracking-wider">
+              A MULTIDISCIPLINARY DESIGNER DRIVEN BY CRAFTING STRIKING AND UNFORGETTABLE SYSTEMS
+            </p>
+
+            <a href="#contact" class="btn-violet-glow inline-flex items-center justify-center rounded-full px-8 py-3.5 font-label text-label-mono text-dark-on-surface uppercase tracking-widest transition-all duration-300 active:scale-95 w-full sm:w-auto">
+              CONTACT ME
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SHOWCASE MARQUEE STRIP (2 COUNTER-SCROLLING ROWS LIKE THE VIDEO) -->
+      <section aria-label="Selected Visual Showcase" class="bg-dark-surface py-6 sm:py-8 border-t border-dark-outline overflow-hidden scroll-zoom-section">
+        <div class="flex flex-col gap-3 sm:gap-4">
+          <!-- Row 1 -->
+          <div data-marquee="1" class="flex items-center gap-3 sm:gap-4 whitespace-nowrap will-change-transform">
+            <div class="w-64 sm:w-80 h-40 sm:h-44 rounded-2xl overflow-hidden border border-dark-outline shrink-0 relative bg-dark-surface-container">
+              <img loading="lazy" decoding="async" src="assets/images/haven-handheld-dashboard.jpg" srcset="assets/images/haven-handheld-dashboard-800.jpg 800w, assets/images/haven-handheld-dashboard.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 60vw, 640px" width="1600" height="1200" alt="Homen smart home energy mobile app UI" class="w-full h-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-4">
+                <span class="font-headline text-label-lg text-dark-on-surface">Homen — Smart Home UI</span>
+              </div>
+            </div>
+            <div class="w-64 sm:w-80 h-40 sm:h-44 rounded-2xl overflow-hidden border border-dark-outline shrink-0 relative bg-dark-surface-container">
+              <img loading="lazy" decoding="async" src="assets/images/borne-wordmark-cover.jpg" srcset="assets/images/borne-wordmark-cover-800.jpg 800w, assets/images/borne-wordmark-cover.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 60vw, 640px" width="1600" height="1000" alt="Borne independent cafe brand identity" class="w-full h-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-4">
+                <span class="font-headline text-label-lg text-dark-on-surface">Borne — Café Identity</span>
+              </div>
+            </div>
+            <div class="w-64 sm:w-80 h-40 sm:h-44 rounded-2xl overflow-hidden border border-dark-outline shrink-0 relative bg-dark-surface-container">
+              <img loading="lazy" decoding="async" src="assets/images/cooksnap-app-brand.jpg" srcset="assets/images/cooksnap-app-brand-800.jpg 800w, assets/images/cooksnap-app-brand.jpg 1080w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 60vw, 640px" width="1080" height="1080" alt="Cooksnap food and recipe mobile app" class="w-full h-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-4">
+                <span class="font-headline text-label-lg text-dark-on-surface">Cooksnap — App &amp; Brand</span>
+              </div>
+            </div>
+            <button type="button" data-project="dell" aria-label="Open Dell Product Brochure project details" class="open-project-btn w-64 sm:w-80 h-40 sm:h-44 rounded-2xl overflow-hidden border border-dark-outline hover:border-sky-blue transition-colors shrink-0 relative bg-dark-surface-container block group text-left">
+              <img loading="lazy" decoding="async" src="assets/images/dell-bags-cases-cover.jpg" srcset="assets/images/dell-bags-cases-cover-800.jpg 800w, assets/images/dell-bags-cases-cover.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 60vw, 640px" width="1600" height="900" alt="Dell Technologies Bags and Cases product brochure" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end justify-between p-4">
+                <span class="font-headline text-label-lg text-dark-on-surface">Dell — Product Brochure</span>
+                <span class="font-label text-label-mono text-sky-blue uppercase tracking-widest">VIEW ↗</span>
+              </div>
+            </button>
+            <div class="w-64 sm:w-80 h-40 sm:h-44 rounded-2xl overflow-hidden border border-dark-outline shrink-0 relative bg-dark-surface-container">
+              <img loading="lazy" decoding="async" src="assets/images/nexhub-stationery-flatlay.jpg" srcset="assets/images/nexhub-stationery-flatlay-800.jpg 800w, assets/images/nexhub-stationery-flatlay.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 60vw, 640px" width="1600" height="1067" alt="NexHub enterprise brand identity and stationery" class="w-full h-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-4">
+                <span class="font-headline text-label-lg text-dark-on-surface">NexHub — Enterprise Brand</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Row 2 -->
+          <div data-marquee="-1" class="flex items-center gap-4 whitespace-nowrap will-change-transform">
+            <div class="w-64 sm:w-80 h-40 sm:h-44 rounded-2xl overflow-hidden border border-dark-outline shrink-0 relative bg-white text-black p-5 flex flex-col justify-between">
+              <span class="font-label text-label-mono text-black/75 uppercase">01 // BRAND PLAYBOOK</span>
+              <div>
+                <p class="font-syne font-extrabold text-headline-md leading-tight text-black whitespace-normal">7+ YEARS IN THE CREATIVE INDUSTRY</p>
+                <p class="font-label text-label-mono text-black/75 mt-1">IDENTITY • UI/UX • SYSTEMS</p>
+              </div>
+            </div>
+            <button type="button" data-project="dell" aria-label="Open Dell Product Brochure project details" class="open-project-btn w-64 sm:w-80 h-40 sm:h-44 rounded-2xl overflow-hidden border border-dark-outline hover:border-sky-blue transition-colors shrink-0 relative bg-dark-surface-container block group text-left">
+              <img loading="lazy" decoding="async" src="assets/images/dell-bags-cases-cover.jpg" srcset="assets/images/dell-bags-cases-cover-800.jpg 800w, assets/images/dell-bags-cases-cover.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 60vw, 640px" width="1600" height="900" alt="Dell Technologies Bags and Cases brochure" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+            </button>
+            <div class="w-64 sm:w-80 h-40 sm:h-44 rounded-2xl overflow-hidden border border-dark-outline shrink-0 relative bg-dark-surface-container">
+              <img loading="lazy" decoding="async" src="assets/images/nexhub-stationery-flatlay.jpg" srcset="assets/images/nexhub-stationery-flatlay-800.jpg 800w, assets/images/nexhub-stationery-flatlay.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 60vw, 640px" width="1600" height="1067" alt="NexHub stationery and brand system" class="w-full h-full object-cover">
+            </div>
+            <div class="w-64 sm:w-80 h-40 sm:h-44 rounded-2xl overflow-hidden border border-dark-outline shrink-0 relative bg-dark-surface-container">
+              <img loading="lazy" decoding="async" src="assets/images/lyke-vegan-tea-packaging.jpg" srcset="assets/images/lyke-vegan-tea-packaging-800.jpg 800w, assets/images/lyke-vegan-tea-packaging.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 60vw, 640px" width="1600" height="1200" alt="Lyke Vegan Tea Premix packaging design" class="w-full h-full object-cover">
+            </div>
+            <div class="w-64 sm:w-80 h-40 sm:h-44 rounded-2xl overflow-hidden border border-dark-outline shrink-0 relative bg-white text-black p-5 flex flex-col justify-between">
+              <span class="font-label text-label-mono text-black/75 uppercase">02 // LEADERSHIP</span>
+              <p class="font-syne font-extrabold text-headline-md leading-tight text-black whitespace-normal">LEADING 4-PERSON CREATIVE PODS</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT ME SECTION (WITH 4 FLOATING 3D IRIDESCENT OBJECTS & HORIZONTAL STORY) -->
+      <section id="about" class="relative bg-dark-surface py-16 sm:py-24 lg:py-36 overflow-hidden scroll-zoom-section">
+        <div class="max-w-5xl mx-auto px-gutter-md sm:px-gutter-lg relative flex flex-col items-center text-center">
+
+          <!-- Top-Left 3D Iridescent Crescent Moon -->
+          <svg viewBox="0 0 120 120" class="float-3d-a hidden sm:block absolute -top-6 left-4 lg:left-8 w-24 h-24 pointer-events-none" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="moon3d" x1="10" y1="10" x2="100" y2="110" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#E0F2FE"></stop>
+                <stop offset="40%" stop-color="#38BDF8"></stop>
+                <stop offset="75%" stop-color="#6366F1"></stop>
+                <stop offset="100%" stop-color="#1E1B4B"></stop>
+              </linearGradient>
+            </defs>
+            <path d="M68 14C42 18 22 40 22 67C22 92 42 110 68 106C50 96 42 78 46 58C49 40 58 24 68 14Z" fill="url(#moon3d)" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"></path>
+          </svg>
+
+          <!-- Top-Right 3D Translucent Purple/Cyan Block -->
+          <svg viewBox="0 0 120 120" class="float-3d-b hidden sm:block absolute -top-8 right-4 lg:right-8 w-24 h-24 pointer-events-none" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="cubeTop" x1="20" y1="20" x2="100" y2="60" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#38BDF8"></stop>
+                <stop offset="100%" stop-color="#8B5CF6"></stop>
+              </linearGradient>
+              <linearGradient id="cubeLeft" x1="20" y1="45" x2="60" y2="105" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#6D28D9"></stop>
+                <stop offset="100%" stop-color="#1E1B4B"></stop>
+              </linearGradient>
+              <linearGradient id="cubeRight" x1="60" y1="45" x2="100" y2="105" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#C026D3"></stop>
+                <stop offset="100%" stop-color="#4C1D95"></stop>
+              </linearGradient>
+            </defs>
+            <polygon points="60,22 98,42 60,62 22,42" fill="url(#cubeTop)" stroke="rgba(255,255,255,0.5)" stroke-width="1.2"></polygon>
+            <polygon points="22,42 60,62 60,102 22,82" fill="url(#cubeLeft)" stroke="rgba(255,255,255,0.25)" stroke-width="1.2"></polygon>
+            <polygon points="60,62 98,42 98,82 60,102" fill="url(#cubeRight)" stroke="rgba(255,255,255,0.25)" stroke-width="1.2"></polygon>
+            <ellipse cx="60" cy="36" rx="10" ry="5" fill="#A5F3FC" fill-opacity="0.7"></ellipse>
+          </svg>
+
+          <!-- Giant ABOUT ME Heading -->
+          <h2 class="font-syne font-extrabold uppercase tracking-tight text-metallic display-3d-section mb-gutter-xl">
+            ABOUT ME
+          </h2>
+
+          <!-- Scroll-Reveal Contrast Paragraph -->
+          <p class="font-headline text-title-md sm:text-headline-md max-w-2xl leading-relaxed text-pretty mb-10">
+            My name is Chinmay, and I am based in India. My creative background lies on visual graphic design, brand identity, typography, motion, and clear visual storytelling,
+            <br><span style="letter-spacing: -0.3px;">turning businesses into cohesive, memorable brands.</span>
+          </p>
+
+          <!-- Bottom-Left Neon Violet Smiley -->
+          <svg viewBox="0 0 120 120" class="float-3d-b hidden sm:block absolute top-32 left-6 lg:left-12 w-20 h-20 pointer-events-none opacity-80" fill="none" aria-hidden="true">
+            <circle cx="60" cy="60" r="42" stroke="#C026D3" stroke-width="3" fill="rgba(147, 51, 234, 0.1)"></circle>
+            <circle cx="60" cy="60" r="42" stroke="rgba(255,255,255,0.5)" stroke-width="1"></circle>
+            <ellipse cx="46" cy="48" rx="4" ry="7" fill="#E879F9"></ellipse>
+            <ellipse cx="74" cy="48" rx="4" ry="7" fill="#E879F9"></ellipse>
+            <path d="M40 68C46 80 74 80 80 68" stroke="#E879F9" stroke-width="3.5" stroke-linecap="round"></path>
+          </svg>
+
+          <!-- Bottom-Right 3D Iridescent Cursor Arrow -->
+          <svg viewBox="0 0 120 120" class="float-3d-a hidden sm:block absolute top-32 right-6 lg:right-12 w-20 h-20 pointer-events-none opacity-80" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="cursor3d" x1="20" y1="20" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#E0F2FE"></stop>
+                <stop offset="45%" stop-color="#818CF8"></stop>
+                <stop offset="100%" stop-color="#C026D3"></stop>
+              </linearGradient>
+            </defs>
+            <path d="M24 22L94 52L62 64L50 96L24 22Z" fill="url(#cursor3d)" stroke="rgba(255,255,255,0.7)" stroke-width="2" stroke-linejoin="round"></path>
+          </svg>
+        </div>
+
+        <!-- COMPANY-WISE WORK EXPERIENCE SLIDER -->
+        <div class="max-w-6xl mx-auto px-gutter-md sm:px-gutter-lg mt-12 sm:mt-14">
+          <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center rounded-full border border-dark-outline bg-dark-surface-container px-4 py-1.5 font-label text-label-mono text-violet-accent uppercase tracking-widest">
+                WORK EXPERIENCE
+              </span>
+              <span class="font-label text-label-mono text-dark-on-surface-variant uppercase hidden sm:inline">
+                5+ YEARS • SLIDE LEFT TO RIGHT →
+              </span>
+            </div>
+            <div class="flex items-center gap-2">
+              <button id="exp-prev" type="button" aria-label="Scroll experience left" class="btn-outline-violet inline-flex items-center justify-center w-10 h-10 rounded-full border border-dark-outline bg-dark-surface-container text-dark-on-surface transition-colors">
+                <span class="material-symbols-outlined text-title-md">arrow_back</span>
+              </button>
+              <button id="exp-next" type="button" aria-label="Scroll experience right" class="btn-outline-violet inline-flex items-center justify-center w-10 h-10 rounded-full border border-dark-outline bg-dark-surface-container text-dark-on-surface transition-colors">
+                <span class="material-symbols-outlined text-title-md">arrow_forward</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="exp-track" class="story-scroll-track flex gap-5 overflow-x-auto snap-x snap-mandatory pb-4 pt-1" tabindex="0" aria-label="Company-wise work experience slider">
+            <!-- 01: eClerx / Dell Technologies -->
+            <article class="w-[85vw] max-w-80 sm:max-w-none sm:w-96 shrink-0 snap-start rounded-3xl border border-dark-outline bg-dark-surface-container p-6 flex flex-col justify-between gap-5 transition-all duration-300 hover:border-fuchsia-400/60">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span class="font-label text-label-mono text-violet-accent uppercase">01 // MAR 2025 – PRESENT</span>
+                  <span class="inline-flex items-center rounded-full border border-dark-outline bg-dark-surface-container-high px-2.5 py-0.5 font-label text-label-mono text-sky-blue uppercase">CURRENT</span>
+                </div>
+                <h3 class="font-syne font-extrabold text-headline-md text-dark-on-surface leading-snug">
+                  eClerx Services Pvt. Ltd.
+                </h3>
+                <p class="font-headline text-body-lg text-dark-on-surface mt-1">
+                  Associate Process Manager
+                </p>
+                <p class="font-label text-label-mono text-dark-on-surface-variant uppercase mt-1 mb-4">
+                  CLIENT: DELL TECHNOLOGIES • PUNE
+                </p>
+                <ul class="space-y-2 text-body-md text-dark-on-surface-variant leading-relaxed list-disc pl-4">
+                  <li>Lead a 4-person cross-functional pod of designers and writers in Agile sprints.</li>
+                  <li>Drive workflow gap analyses and change impact assessments for enterprise UI/UX.</li>
+                  <li>Ship interactive docs, release guides, whitepapers, and AI-assisted decks (Firefly &amp; Synthesia).</li>
+                </ul>
+              </div>
+              <div class="flex flex-wrap gap-2 pt-3 border-t border-dark-outline">
+                <span class="rounded-full bg-dark-surface-container-high px-3 py-1 font-label text-label-mono text-dark-on-surface-variant">ENTERPRISE UX</span>
+                <span class="rounded-full bg-dark-surface-container-high px-3 py-1 font-label text-label-mono text-dark-on-surface-variant">TEAM LEAD</span>
+              </div>
+            </article>
+
+            <!-- 02: CrossCountry Infotech -->
+            <article class="w-[85vw] max-w-80 sm:max-w-none sm:w-96 shrink-0 snap-start rounded-3xl border border-dark-outline bg-dark-surface-container p-6 flex flex-col justify-between gap-5 transition-all duration-300 hover:border-sky-blue/60">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span class="font-label text-label-mono text-sky-blue uppercase">02 // AUG 2024 – FEB 2025</span>
+                  <span class="font-label text-label-mono text-dark-on-surface-variant uppercase">REMOTE</span>
+                </div>
+                <h3 class="font-syne font-extrabold text-headline-md text-dark-on-surface leading-snug">
+                  CrossCountry Infotech
+                </h3>
+                <p class="font-headline text-body-lg text-dark-on-surface mt-1">
+                  Graphic &amp; UI Designer
+                </p>
+                <p class="font-label text-label-mono text-dark-on-surface-variant uppercase mt-1 mb-4">
+                  PUNE, INDIA (REMOTE)
+                </p>
+                <ul class="space-y-2 text-body-md text-dark-on-surface-variant leading-relaxed list-disc pl-4">
+                  <li>Led visual redesign and rebranding of corporate whitepapers, client decks, and digital media.</li>
+                  <li>Collaborated directly with overseas clients from initial concept through final delivery.</li>
+                </ul>
+              </div>
+              <div class="flex flex-wrap gap-2 pt-3 border-t border-dark-outline">
+                <span class="rounded-full bg-dark-surface-container-high px-3 py-1 font-label text-label-mono text-dark-on-surface-variant">REBRANDING</span>
+                <span class="rounded-full bg-dark-surface-container-high px-3 py-1 font-label text-label-mono text-dark-on-surface-variant">GLOBAL CLIENTS</span>
+              </div>
+            </article>
+
+            <!-- 03: Quadrant Knowledge Solutions -->
+            <article class="w-[85vw] max-w-80 sm:max-w-none sm:w-96 shrink-0 snap-start rounded-3xl border border-dark-outline bg-dark-surface-container p-6 flex flex-col justify-between gap-5 transition-all duration-300 hover:border-fuchsia-400/60">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span class="font-label text-label-mono text-violet-accent uppercase">03 // APR 2022 – JUL 2024</span>
+                  <span class="font-label text-label-mono text-dark-on-surface-variant uppercase">PUNE</span>
+                </div>
+                <h3 class="font-syne font-extrabold text-headline-md text-dark-on-surface leading-snug">
+                  Quadrant Knowledge Solutions
+                </h3>
+                <p class="font-headline text-body-lg text-dark-on-surface mt-1">
+                  Graphic &amp; UI Designer
+                </p>
+                <p class="font-label text-label-mono text-dark-on-surface-variant uppercase mt-1 mb-4">
+                  PUNE, INDIA
+                </p>
+                <ul class="space-y-2 text-body-md text-dark-on-surface-variant leading-relaxed list-disc pl-4">
+                  <li>Redesigned product dashboard UI for clearer navigation hierarchy, user flows, and usability.</li>
+                  <li>Created web layouts, icon systems, infographics, onboarding decks, and podcast motion graphics.</li>
+                </ul>
+              </div>
+              <div class="flex flex-wrap gap-2 pt-3 border-t border-dark-outline">
+                <span class="rounded-full bg-dark-surface-container-high px-3 py-1 font-label text-label-mono text-dark-on-surface-variant">DASHBOARD UI</span>
+                <span class="rounded-full bg-dark-surface-container-high px-3 py-1 font-label text-label-mono text-dark-on-surface-variant">MOTION</span>
+              </div>
+            </article>
+
+            <!-- 04: GoodDot -->
+            <article class="w-[85vw] max-w-80 sm:max-w-none sm:w-96 shrink-0 snap-start rounded-3xl border border-dark-outline bg-dark-surface-container p-6 flex flex-col justify-between gap-5 transition-all duration-300 hover:border-sky-blue/60">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span class="font-label text-label-mono text-sky-blue uppercase">04 // MAR 2021 – APR 2022</span>
+                  <span class="font-label text-label-mono text-dark-on-surface-variant uppercase">UDAIPUR</span>
+                </div>
+                <h3 class="font-syne font-extrabold text-headline-md text-dark-on-surface leading-snug">
+                  GoodDot
+                </h3>
+                <p class="font-headline text-body-lg text-dark-on-surface mt-1">
+                  User Interface Designer
+                </p>
+                <p class="font-label text-label-mono text-dark-on-surface-variant uppercase mt-1 mb-4">
+                  UDAIPUR, INDIA
+                </p>
+                <ul class="space-y-2 text-body-md text-dark-on-surface-variant leading-relaxed list-disc pl-4">
+                  <li>Designed e-commerce website UI and unified brand identity across digital and physical touchpoints.</li>
+                  <li>Created packaging for 3 core product lines and directed product photoshoots &amp; post-production.</li>
+                </ul>
+              </div>
+              <div class="flex flex-wrap gap-2 pt-3 border-t border-dark-outline">
+                <span class="rounded-full bg-dark-surface-container-high px-3 py-1 font-label text-label-mono text-dark-on-surface-variant">E-COMMERCE</span>
+                <span class="rounded-full bg-dark-surface-container-high px-3 py-1 font-label text-label-mono text-dark-on-surface-variant">PACKAGING</span>
+              </div>
+            </article>
+
+            <!-- 05: MyBranding Company -->
+            <article class="w-[85vw] max-w-80 sm:max-w-none sm:w-96 shrink-0 snap-start rounded-3xl border border-dark-outline bg-dark-surface-container p-6 flex flex-col justify-between gap-5 transition-all duration-300 hover:border-fuchsia-400/60">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span class="font-label text-label-mono text-violet-accent uppercase">05 // JAN 2020 – MAR 2021</span>
+                  <span class="font-label text-label-mono text-dark-on-surface-variant uppercase">UDAIPUR</span>
+                </div>
+                <h3 class="font-syne font-extrabold text-headline-md text-dark-on-surface leading-snug">
+                  MyBranding Company
+                </h3>
+                <p class="font-headline text-body-lg text-dark-on-surface mt-1">
+                  Graphic Designer
+                </p>
+                <p class="font-label text-label-mono text-dark-on-surface-variant uppercase mt-1 mb-4">
+                  UDAIPUR, INDIA
+                </p>
+                <ul class="space-y-2 text-body-md text-dark-on-surface-variant leading-relaxed list-disc pl-4">
+                  <li>Crafted showcase pages, web banners, and print campaigns for Unacademy, Nykaa, and more.</li>
+                  <li>Managed 22 concurrent client accounts with motion graphics and video editing.</li>
+                </ul>
+              </div>
+              <div class="flex flex-wrap gap-2 pt-3 border-t border-dark-outline">
+                <span class="rounded-full bg-dark-surface-container-high px-3 py-1 font-label text-label-mono text-dark-on-surface-variant">22 ACCOUNTS</span>
+                <span class="rounded-full bg-dark-surface-container-high px-3 py-1 font-label text-label-mono text-dark-on-surface-variant">CAMPAIGNS</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- COMPACT ICON-DRIVEN SKILLS BENTO -->
+      <section id="skills" class="bg-dark-surface py-12 sm:py-14 lg:py-20 scroll-zoom-section" data-zoom border-t border-dark-outline">
+        <div class="max-w-6xl mx-auto px-gutter-md sm:px-gutter-lg">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+            <div>
+              <span class="inline-flex items-center rounded-full border border-dark-outline bg-dark-surface-container px-4 py-1.5 font-label text-label-mono text-violet-accent uppercase tracking-widest mb-3">
+                CAPABILITIES &amp; TOOLKIT
+              </span>
+              <h2 class="font-syne font-extrabold uppercase tracking-tight text-metallic display-3d-section">
+                SKILLS
+              </h2>
+            </div>
+            <p class="font-label text-label-mono text-dark-on-surface-variant uppercase">
+              CRAFT • SYSTEMS • LEADERSHIP • AI
+            </p>
+          </div>
+
+          <!-- 4-Column Compact Bento Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <!-- 01: UI & Product -->
+            <div class="rounded-2xl border border-dark-outline bg-dark-surface-container p-5 flex flex-col gap-4 transition-colors hover:border-fuchsia-400/50">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-dark-surface-container-high border border-dark-outline flex items-center justify-center text-violet-accent shrink-0">
+                  <span class="material-symbols-outlined text-title-md">devices</span>
+                </div>
+                <h3 class="font-syne font-extrabold text-title-md text-dark-on-surface">UI &amp; Product</h3>
+              </div>
+              <ul class="space-y-2.5 text-body-md text-dark-on-surface-variant">
+                <li class="flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-body-lg text-sky-blue shrink-0">web</span>
+                  <span>Responsive Web &amp; Landing</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-body-lg text-sky-blue shrink-0">dashboard</span>
+                  <span>Dashboard UI &amp; User Flows</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-body-lg text-sky-blue shrink-0">touch_app</span>
+                  <span>Prototyping &amp; Usability</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- 02: Design Systems -->
+            <div class="rounded-2xl border border-dark-outline bg-dark-surface-container p-5 flex flex-col gap-4 transition-colors hover:border-sky-blue/50">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-dark-surface-container-high border border-dark-outline flex items-center justify-center text-sky-blue shrink-0">
+                  <span class="material-symbols-outlined text-title-md">widgets</span>
+                </div>
+                <h3 class="font-syne font-extrabold text-title-md text-dark-on-surface">Design Systems</h3>
+              </div>
+              <ul class="space-y-2.5 text-body-md text-dark-on-surface-variant">
+                <li class="flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-body-lg text-violet-accent shrink-0">layers</span>
+                  <span>Figma Component Libraries</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-body-lg text-violet-accent shrink-0">palette</span>
+                  <span>Brand Guides &amp; WCAG</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-body-lg text-violet-accent shrink-0">code</span>
+                  <span>Design Docs &amp; Dev Handoff</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- 03: Brand & Motion -->
+            <div class="rounded-2xl border border-dark-outline bg-dark-surface-container p-5 flex flex-col gap-4 transition-colors hover:border-fuchsia-400/50">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-dark-surface-container-high border border-dark-outline flex items-center justify-center text-violet-accent shrink-0">
+                  <span class="material-symbols-outlined text-title-md">auto_awesome</span>
+                </div>
+                <h3 class="font-syne font-extrabold text-title-md text-dark-on-surface">Brand &amp; Motion</h3>
+              </div>
+              <ul class="space-y-2.5 text-body-md text-dark-on-surface-variant">
+                <li class="flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-body-lg text-sky-blue shrink-0">draw</span>
+                  <span>Identity, Logos &amp; Packaging</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-body-lg text-sky-blue shrink-0">campaign</span>
+                  <span>Print &amp; Campaign Assets</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-body-lg text-sky-blue shrink-0">movie_edit</span>
+                  <span>Motion Graphics &amp; Video</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- 04: Leadership & AI -->
+            <div class="rounded-2xl border border-dark-outline bg-dark-surface-container p-5 flex flex-col gap-4 transition-colors hover:border-sky-blue/50">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-dark-surface-container-high border border-dark-outline flex items-center justify-center text-sky-blue shrink-0">
+                  <span class="material-symbols-outlined text-title-md">hub</span>
+                </div>
+                <h3 class="font-syne font-extrabold text-title-md text-dark-on-surface">Leadership &amp; AI</h3>
+              </div>
+              <ul class="space-y-2.5 text-body-md text-dark-on-surface-variant">
+                <li class="flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-body-lg text-violet-accent shrink-0">groups</span>
+                  <span>Agile Pods &amp; Global Clients</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-body-lg text-violet-accent shrink-0">analytics</span>
+                  <span>Gap Analysis &amp; Exec Decks</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-body-lg text-violet-accent shrink-0">smart_toy</span>
+                  <span>Firefly &amp; Synthesia AI</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Compact Icon Tool Dock -->
+          <div class="mt-4 rounded-2xl border border-dark-outline bg-dark-surface-container px-5 py-4 flex flex-wrap items-center justify-between gap-4">
+            <span class="font-label text-label-mono text-violet-accent uppercase tracking-widest shrink-0">
+              DAILY STACK
+            </span>
+            <div class="flex flex-wrap items-center gap-2.5">
+              <span class="inline-flex items-center gap-1.5 rounded-full border border-dark-outline bg-dark-surface-container-high px-3 py-1 font-label text-label-mono text-dark-on-surface">
+                <span class="material-symbols-outlined text-body-md text-violet-accent">design_services</span>Figma
+              </span>
+              <span class="inline-flex items-center gap-1.5 rounded-full border border-dark-outline bg-dark-surface-container-high px-3 py-1 font-label text-label-mono text-dark-on-surface">
+                <span class="material-symbols-outlined text-body-md text-violet-accent">polyline</span>Adobe XD
+              </span>
+              <span class="inline-flex items-center gap-1.5 rounded-full border border-dark-outline bg-dark-surface-container-high px-3 py-1 font-label text-label-mono text-dark-on-surface">
+                <span class="material-symbols-outlined text-body-md text-sky-blue">brush</span>Illustrator
+              </span>
+              <span class="inline-flex items-center gap-1.5 rounded-full border border-dark-outline bg-dark-surface-container-high px-3 py-1 font-label text-label-mono text-dark-on-surface">
+                <span class="material-symbols-outlined text-body-md text-sky-blue">photo_filter</span>Photoshop
+              </span>
+              <span class="inline-flex items-center gap-1.5 rounded-full border border-dark-outline bg-dark-surface-container-high px-3 py-1 font-label text-label-mono text-dark-on-surface">
+                <span class="material-symbols-outlined text-body-md text-dark-on-surface-variant">menu_book</span>InDesign
+              </span>
+              <span class="inline-flex items-center gap-1.5 rounded-full border border-dark-outline bg-dark-surface-container-high px-3 py-1 font-label text-label-mono text-dark-on-surface">
+                <span class="material-symbols-outlined text-body-md text-dark-on-surface-variant">videocam</span>Premiere Pro
+              </span>
+              <span class="inline-flex items-center gap-1.5 rounded-full border border-dark-outline bg-dark-surface-container-high px-3 py-1 font-label text-label-mono text-sky-blue">
+                <span class="material-symbols-outlined text-body-md text-sky-blue">auto_fix</span>Firefly AI
+              </span>
+              <span class="inline-flex items-center gap-1.5 rounded-full border border-dark-outline bg-dark-surface-container-high px-3 py-1 font-label text-label-mono text-sky-blue">
+                <span class="material-symbols-outlined text-body-md text-sky-blue">record_voice_over</span>Synthesia
+              </span>
+              <span class="inline-flex items-center gap-1.5 rounded-full border border-dark-outline bg-dark-surface-container-high px-3 py-1 font-label text-label-mono text-dark-on-surface">
+                <span class="material-symbols-outlined text-body-md text-dark-on-surface-variant">slideshow</span>PowerPoint
+              </span>
+              <span class="inline-flex items-center gap-1.5 rounded-full border border-dark-outline bg-dark-surface-container-high px-3 py-1 font-label text-label-mono text-dark-on-surface">
+                <span class="material-symbols-outlined text-body-md text-dark-on-surface-variant">cloud_done</span>SharePoint
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES SECTION (CONTRAST WHITE ROUNDED SHEET LIKE THE VIDEO) -->
+      <section id="services" class="bg-white text-black rounded-t-3xl py-16 sm:py-20 lg:py-28 scroll-zoom-section">
+        <div class="max-w-5xl mx-auto px-gutter-md sm:px-gutter-lg">
+          <h2 class="font-syne font-extrabold uppercase text-center tracking-tight text-black display-3d-section mb-12 sm:mb-16">
+            SERVICES
+          </h2>
+
+          <div class="divide-y divide-black/10 border-t border-b border-black/10">
+            <!-- 01 -->
+            <div class="py-6 sm:py-8 grid grid-cols-1 sm:grid-cols-12 gap-3 sm:gap-8 items-center">
+              <div class="sm:col-span-3">
+                <span class="font-syne font-extrabold num-3d-lg text-black tabular-nums">01</span>
+              </div>
+              <div class="sm:col-span-9 flex flex-col gap-1.5">
+                <h3 class="font-syne font-extrabold text-headline-md text-black uppercase">BRAND IDENTITY</h3>
+                <p class="text-body-md text-black/70 max-w-xl">Crafting cohesive visual identities — from logos and color systems to full brand playbooks — that communicate a clear and memorable presence.</p>
+              </div>
+            </div>
+
+            <!-- 02 -->
+            <div class="py-6 sm:py-8 grid grid-cols-1 sm:grid-cols-12 gap-3 sm:gap-8 items-center">
+              <div class="sm:col-span-3">
+                <span class="font-syne font-extrabold num-3d-lg text-black tabular-nums">02</span>
+              </div>
+              <div class="sm:col-span-9 flex flex-col gap-1.5">
+                <h3 class="font-syne font-extrabold text-headline-md text-black uppercase">UI/UX &amp; WEB DESIGN</h3>
+                <p class="text-body-md text-black/70 max-w-xl">Designing clean, modern, and conversion-focused websites, mobile apps, and high-clarity dashboards with attention to typography and usability.</p>
+              </div>
+            </div>
+
+            <!-- 03 -->
+            <div class="py-6 sm:py-8 grid grid-cols-1 sm:grid-cols-12 gap-3 sm:gap-8 items-center">
+              <div class="sm:col-span-3">
+                <span class="font-syne font-extrabold num-3d-lg text-black tabular-nums">03</span>
+              </div>
+              <div class="sm:col-span-9 flex flex-col gap-1.5">
+                <h3 class="font-syne font-extrabold text-headline-md text-black uppercase">MOTION DESIGN</h3>
+                <p class="text-body-md text-black/70 max-w-xl">Dynamic animations, scroll-stopping social reels, and motion graphics that add energy and storytelling to brands, products, and campaigns.</p>
+              </div>
+            </div>
+
+            <!-- 04 -->
+            <div class="py-6 sm:py-8 grid grid-cols-1 sm:grid-cols-12 gap-3 sm:gap-8 items-center">
+              <div class="sm:col-span-3">
+                <span class="font-syne font-extrabold num-3d-lg text-black tabular-nums">04</span>
+              </div>
+              <div class="sm:col-span-9 flex flex-col gap-1.5">
+                <h3 class="font-syne font-extrabold text-headline-md text-black uppercase">ENTERPRISE SYSTEMS</h3>
+                <p class="text-body-md text-black/70 max-w-xl">Executive pitch decks, change-enablement playbooks, and modular visual workflows designed to simplify complex software rollouts.</p>
+              </div>
+            </div>
+
+            <!-- 05 -->
+            <div class="py-6 sm:py-8 grid grid-cols-1 sm:grid-cols-12 gap-3 sm:gap-8 items-center">
+              <div class="sm:col-span-3">
+                <span class="font-syne font-extrabold num-3d-lg text-black tabular-nums">05</span>
+              </div>
+              <div class="sm:col-span-9 flex flex-col gap-1.5">
+                <h3 class="font-syne font-extrabold text-headline-md text-black uppercase">PACKAGING &amp; AI WORKFLOWS</h3>
+                <p class="text-body-md text-black/70 max-w-xl">Tactile product packaging, print collateral, and AI-accelerated creative pipelines built to explore faster and ship at scale.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS SECTION (DARK ROUNDED CARDS WITH BENTO COLLAGES LIKE THE VIDEO) -->
+      <section id="projects" class="bg-dark-surface py-16 sm:py-20 lg:py-28 scroll-zoom-section">
+        <div class="max-w-5xl mx-auto px-gutter-md sm:px-gutter-lg flex flex-col gap-6 sm:gap-8">
+
+          <!-- Project 01 -->
+          <article class="branding-expand-card rounded-3xl border border-dark-outline bg-dark-surface-container p-5 sm:p-8 flex flex-col">
+            <div class="flex flex-wrap items-center justify-between gap-4 mb-5 sm:mb-6">
+              <div class="flex items-center gap-4 sm:gap-6">
+                <span class="font-syne font-extrabold num-3d-md text-dark-on-surface tabular-nums">01</span>
+                <div>
+                  <p class="font-label text-label-mono text-dark-on-surface-variant uppercase">ENTERPRISE</p>
+                  <h3 class="font-headline text-title-md text-dark-on-surface">Dell Product Brochure</h3>
+                </div>
+              </div>
+              <div class="flex flex-wrap items-center gap-2.5 sm:gap-3 w-full sm:w-auto">
+                <button type="button" aria-expanded="false" class="toggle-expand-btn btn-outline-violet inline-flex items-center rounded-full border border-dark-outline bg-dark-surface px-4 py-2 font-label text-label-mono text-dark-on-surface-variant uppercase tracking-wider transition-colors">
+                  EXPAND ALL
+                </button>
+                <button type="button" data-project="dell" aria-label="Open Dell Product Brochure project details" class="open-project-btn dell-project-link btn-outline-violet rounded-full border border-dark-outline px-5 sm:px-6 py-2 sm:py-2.5 font-label text-label-mono text-dark-on-surface uppercase transition-all duration-300 active:scale-95 inline-flex items-center gap-2 text-left">
+                  <span>LIVE PROJECT</span>
+                  <span aria-hidden="true">↗</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-3 sm:gap-4">
+              <div class="md:col-span-4 grid grid-cols-2 md:grid-cols-1 gap-3 sm:gap-4">
+                <button type="button" data-project="dell" aria-label="Open Dell Product Brochure project details" class="open-project-btn dell-project-link group h-32 sm:h-36 rounded-2xl overflow-hidden border border-dark-outline hover:border-sky-blue transition-all duration-500 active:scale-95 block text-left">
+                  <img loading="lazy" decoding="async" src="assets/images/dell-bags-cases-cover.jpg" srcset="assets/images/dell-bags-cases-cover-800.jpg 800w, assets/images/dell-bags-cases-cover.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 60vw, 640px" width="1600" height="900" alt="Dell Technologies Bags and Cases flat-lay cover" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                </button>
+                <button type="button" data-project="dell" aria-label="Open Dell Product Brochure project details" class="open-project-btn dell-project-link group h-32 sm:h-36 rounded-2xl overflow-hidden border border-dark-outline hover:border-sky-blue transition-all duration-500 active:scale-95 block text-left">
+                  <img loading="lazy" decoding="async" src="assets/images/dell-ecoloop-features.jpg" srcset="assets/images/dell-ecoloop-features-800.jpg 800w, assets/images/dell-ecoloop-features.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 60vw, 640px" width="1600" height="900" alt="Dell EcoLoop backpack features at a glance anatomy" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                </button>
+              </div>
+              <button type="button" data-project="dell" aria-label="Open Dell Product Brochure project details" class="open-project-btn dell-project-link group md:col-span-8 h-52 sm:h-72 md:h-auto rounded-2xl overflow-hidden border border-dark-outline hover:border-sky-blue transition-all duration-500 active:scale-95 block text-left">
+                <img loading="lazy" decoding="async" src="assets/images/dell-bags-cases-hero-spread.jpg" srcset="assets/images/dell-bags-cases-hero-spread-800.jpg 800w, assets/images/dell-bags-cases-hero-spread.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 60vw, 640px" width="1600" height="900" alt="Dell Technologies Bags and Cases hero brochure spread" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+              </button>
+            </div>
+
+            <!-- Hover/Tap-Extended Gallery Boundary -->
+            <div class="branding-extra-grid">
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4">
+                <button type="button" data-project="dell" aria-label="Open Dell Product Brochure project details" class="open-project-btn dell-project-link group h-40 rounded-2xl overflow-hidden border border-dark-outline hover:border-sky-blue transition-all duration-500 active:scale-95 block text-left">
+                  <img loading="lazy" decoding="async" src="assets/images/dell-ecoloop-environment.jpg" srcset="assets/images/dell-ecoloop-environment-800.jpg 800w, assets/images/dell-ecoloop-environment.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 60vw, 640px" width="1600" height="900" alt="Dell EcoLoop environmental sustainability spread" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                </button>
+                <button type="button" data-project="dell" aria-label="Open Dell Product Brochure project details" class="open-project-btn dell-project-link group h-40 rounded-2xl overflow-hidden border border-dark-outline hover:border-sky-blue transition-all duration-500 active:scale-95 block text-left">
+                  <img loading="lazy" decoding="async" src="assets/images/dell-bags-cases-series.jpg" srcset="assets/images/dell-bags-cases-series-800.jpg 800w, assets/images/dell-bags-cases-series.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 60vw, 640px" width="1600" height="900" alt="Dell Bags and Cases series lineup overview" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                </button>
+                <button type="button" data-project="dell" aria-label="Open Dell Product Brochure project details" class="open-project-btn dell-project-link group h-40 rounded-2xl overflow-hidden border border-dark-outline hover:border-sky-blue transition-all duration-500 active:scale-95 block text-left">
+                  <img loading="lazy" decoding="async" src="assets/images/dell-bags-cases-selector.jpg" srcset="assets/images/dell-bags-cases-selector-800.jpg 800w, assets/images/dell-bags-cases-selector.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 60vw, 640px" width="1600" height="900" alt="Choose the right Dell Bags and Cases selector" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02 -->
+          <article class="branding-expand-card rounded-3xl border border-dark-outline bg-dark-surface-container p-5 sm:p-8 flex flex-col">
+            <div class="flex flex-wrap items-center justify-between gap-4 mb-5 sm:mb-6">
+              <div class="flex items-center gap-4 sm:gap-6">
+                <span class="font-syne font-extrabold num-3d-md text-dark-on-surface tabular-nums">02</span>
+                <div>
+                  <p class="font-label text-label-mono text-dark-on-surface-variant uppercase">BRANDING</p>
+                  <h3 class="font-headline text-title-md text-dark-on-surface">Brand Identity &amp; Packaging Suite</h3>
+                </div>
+              </div>
+              <div class="flex flex-wrap items-center gap-2.5 sm:gap-3 w-full sm:w-auto">
+                <button type="button" aria-expanded="false" class="toggle-expand-btn btn-outline-violet inline-flex items-center rounded-full border border-dark-outline bg-dark-surface px-4 py-2 font-label text-label-mono text-dark-on-surface-variant uppercase tracking-wider transition-colors">
+                  EXPAND ALL
+                </button>
+                <button type="button" data-project="branding" class="open-project-btn btn-outline-violet rounded-full border border-dark-outline px-5 sm:px-6 py-2 sm:py-2.5 font-label text-label-mono text-dark-on-surface uppercase transition-colors">
+                  LIVE PROJECT
+                </button>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-3 sm:gap-4">
+              <div class="md:col-span-8 h-52 sm:h-64 md:h-72 rounded-2xl overflow-hidden border border-dark-outline">
+                <img loading="lazy" decoding="async" src="assets/images/nexhub-identity-grid.jpg" srcset="assets/images/nexhub-identity-grid-800.jpg 800w, assets/images/nexhub-identity-grid.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 60vw, 640px" width="1600" height="1200" alt="NexHub enterprise brand identity, negative space logo grid, and stationery" class="w-full h-full object-cover">
+              </div>
+              <div class="md:col-span-4 h-48 sm:h-64 md:h-72 rounded-2xl overflow-hidden border border-dark-outline">
+                <img loading="lazy" decoding="async" src="assets/images/nexhub-presentation-box.jpg" srcset="assets/images/nexhub-presentation-box-800.jpg 800w, assets/images/nexhub-presentation-box.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 60vw, 640px" width="1600" height="1067" alt="NexHub luxury presentation box mockup" class="w-full h-full object-cover">
+              </div>
+            </div>
+
+            <!-- Hover/Tap-Extended Gallery Boundary -->
+            <div class="branding-extra-grid">
+              <div class="grid grid-cols-1 sm:grid-cols-1 gap-3 sm:gap-4">
+                <div class="h-52 sm:h-64 rounded-2xl overflow-hidden border border-dark-outline bg-dark-surface">
+                  <img loading="lazy" decoding="async" src="assets/images/nexhub-stationery-flatlay.jpg" srcset="assets/images/nexhub-stationery-flatlay-800.jpg 800w, assets/images/nexhub-stationery-flatlay.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 60vw, 640px" width="1600" height="1067" alt="NexHub corporate stationery flat-lay" class="w-full h-full object-cover">
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 03 -->
+          <article class="branding-expand-card rounded-3xl border border-dark-outline bg-dark-surface-container p-5 sm:p-8 flex flex-col">
+            <div class="flex flex-wrap items-center justify-between gap-4 mb-5 sm:mb-6">
+              <div class="flex items-center gap-4 sm:gap-6">
+                <span class="font-syne font-extrabold num-3d-md text-dark-on-surface tabular-nums">03</span>
+                <div>
+                  <p class="font-label text-label-mono text-dark-on-surface-variant uppercase">Logo &amp; BRANDING</p>
+                  <h3 class="font-headline text-title-md text-dark-on-surface">BORNE - Coffee shop</h3>
+                </div>
+              </div>
+              <div class="flex flex-wrap items-center gap-2.5 sm:gap-3 w-full sm:w-auto">
+                <button type="button" aria-expanded="false" class="toggle-expand-btn btn-outline-violet inline-flex items-center rounded-full border border-dark-outline bg-dark-surface px-4 py-2 font-label text-label-mono text-dark-on-surface-variant uppercase tracking-wider transition-colors">
+                  EXPAND ALL
+                </button>
+                <button type="button" data-project="uiux" class="open-project-btn btn-outline-violet rounded-full border border-dark-outline px-5 sm:px-6 py-2 sm:py-2.5 font-label text-label-mono text-dark-on-surface uppercase transition-colors">
+                  LIVE PROJECT
+                </button>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-3 sm:gap-4">
+              <div class="md:col-span-6 h-52 sm:h-64 md:h-72 rounded-2xl overflow-hidden border border-dark-outline bg-dark-surface">
+                <img loading="lazy" decoding="async" src="assets/images/borne-wordmark-cover.jpg" srcset="assets/images/borne-wordmark-cover-800.jpg 800w, assets/images/borne-wordmark-cover.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 60vw, 640px" width="1600" height="1000" alt="Borne Coffee Shop retro-geometric wordmark cover" class="w-full h-full object-cover">
+              </div>
+              <div class="md:col-span-6 h-52 sm:h-64 md:h-72 rounded-2xl overflow-hidden border border-dark-outline bg-dark-surface">
+                <img loading="lazy" decoding="async" src="assets/images/borne-packaging.jpg" srcset="assets/images/borne-packaging-800.jpg 800w, assets/images/borne-packaging.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 60vw, 640px" width="1600" height="1000" alt="Borne Coffee Shop cup, pastry pouch, and carry bag packaging" class="w-full h-full object-cover">
+              </div>
+            </div>
+
+            <!-- Hover/Tap-Extended Gallery Boundary -->
+            <div class="branding-extra-grid">
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4">
+                <div class="h-44 sm:h-48 rounded-2xl overflow-hidden border border-dark-outline bg-dark-surface">
+                  <img loading="lazy" decoding="async" src="assets/images/borne-cafe-interior.jpg" srcset="assets/images/borne-cafe-interior-800.jpg 800w, assets/images/borne-cafe-interior.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 60vw, 640px" width="1600" height="1000" alt="Borne café interior and overview in Davao City" class="w-full h-full object-cover">
+                </div>
+                <div class="h-44 sm:h-48 rounded-2xl overflow-hidden border border-dark-outline bg-dark-surface">
+                  <img loading="lazy" decoding="async" src="assets/images/borne-monogram-grid.jpg" srcset="assets/images/borne-monogram-grid-800.jpg 800w, assets/images/borne-monogram-grid.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 60vw, 640px" width="1600" height="1000" alt="Borne B monogram construction grid and wordmark refinement" class="w-full h-full object-cover">
+                </div>
+                <div class="h-44 sm:h-48 rounded-2xl overflow-hidden border border-dark-outline bg-dark-surface">
+                  <img loading="lazy" decoding="async" src="assets/images/borne-audience-palette.jpg" srcset="assets/images/borne-audience-palette-800.jpg 800w, assets/images/borne-audience-palette.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 60vw, 640px" width="1600" height="1000" alt="Borne Coffee Shop target audience and brand color palette" class="w-full h-full object-cover">
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 04 -->
+          <article class="branding-expand-card rounded-3xl border border-dark-outline bg-dark-surface-container p-5 sm:p-8 flex flex-col">
+            <div class="flex flex-wrap items-center justify-between gap-4 mb-5 sm:mb-6">
+              <div class="flex items-center gap-4 sm:gap-6">
+                <span class="font-syne font-extrabold num-3d-md text-dark-on-surface tabular-nums">04</span>
+                <div>
+                  <p class="font-label text-label-mono text-dark-on-surface-variant uppercase">UI/UX DESIGN</p>
+                  <h3 class="font-headline text-title-md text-dark-on-surface">HAVEN — Smart Home Control Mobile App</h3>
+                </div>
+              </div>
+              <div class="flex flex-wrap items-center gap-2.5 sm:gap-3 w-full sm:w-auto">
+                <button type="button" aria-expanded="false" class="toggle-expand-btn btn-outline-violet inline-flex items-center rounded-full border border-dark-outline bg-dark-surface px-4 py-2 font-label text-label-mono text-dark-on-surface-variant uppercase tracking-wider transition-colors">
+                  EXPAND ALL
+                </button>
+                <button type="button" data-project="haven" class="open-project-btn btn-outline-violet rounded-full border border-dark-outline px-5 sm:px-6 py-2 sm:py-2.5 font-label text-label-mono text-dark-on-surface uppercase transition-colors">
+                  LIVE PROJECT
+                </button>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-3 sm:gap-4">
+              <div class="md:col-span-6 h-52 sm:h-64 md:h-72 rounded-2xl overflow-hidden border border-dark-outline bg-dark-surface">
+                <img loading="lazy" decoding="async" src="assets/images/haven-handheld-dashboard.jpg" srcset="assets/images/haven-handheld-dashboard-800.jpg 800w, assets/images/haven-handheld-dashboard.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 60vw, 640px" width="1600" height="1200" alt="HAVEN Smart Home Control Mobile App handheld home dashboard" class="w-full h-full object-cover">
+              </div>
+              <div class="md:col-span-6 h-52 sm:h-64 md:h-72 rounded-2xl overflow-hidden border border-dark-outline bg-dark-surface">
+                <img loading="lazy" decoding="async" src="assets/images/haven-four-screen-flow.jpg" srcset="assets/images/haven-four-screen-flow-800.jpg 800w, assets/images/haven-four-screen-flow.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 60vw, 640px" width="1600" height="1200" alt="HAVEN four-screen mobile UI flow showing onboarding, dashboard, air purifier, and devices" class="w-full h-full object-cover">
+              </div>
+            </div>
+
+            <!-- Hover/Tap-Extended Gallery Boundary -->
+            <div class="branding-extra-grid">
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4">
+                <div class="h-44 sm:h-48 rounded-2xl overflow-hidden border border-dark-outline bg-dark-surface">
+                  <img loading="lazy" decoding="async" src="assets/images/haven-three-screen-preview.jpg" srcset="assets/images/haven-three-screen-preview-800.jpg 800w, assets/images/haven-three-screen-preview.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 60vw, 640px" width="1600" height="1200" alt="HAVEN three-screen floating device and energy control preview" class="w-full h-full object-cover">
+                </div>
+                <div class="h-44 sm:h-48 rounded-2xl overflow-hidden border border-dark-outline bg-dark-surface">
+                  <img loading="lazy" decoding="async" src="assets/images/haven-devices-list.jpg" srcset="assets/images/haven-devices-list-800.jpg 800w, assets/images/haven-devices-list.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 60vw, 640px" width="1600" height="1200" alt="HAVEN smart home devices list and room filter UI" class="w-full h-full object-cover">
+                </div>
+                <div class="h-44 sm:h-48 rounded-2xl overflow-hidden border border-dark-outline bg-dark-surface">
+                  <img loading="lazy" decoding="async" src="assets/images/haven-angled-showcase.jpg" srcset="assets/images/haven-angled-showcase-800.jpg 800w, assets/images/haven-angled-showcase.jpg 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 60vw, 640px" width="1600" height="1200" alt="HAVEN angled mobile UI showcase for air quality and energy tracking" class="w-full h-full object-cover">
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- View More on Behance -->
+          <div class="pt-4 flex justify-center">
+            <a href="https://www.behance.net/chinmaymandawat25" target="_blank" rel="noopener noreferrer" class="btn-violet-glow rounded-full px-8 py-3.5 font-label text-label-lg text-white uppercase tracking-wider transition-all duration-300 active:scale-95 inline-flex items-center justify-center gap-2.5 w-full sm:w-auto">
+              <span>View more</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- CONTACT & FOOTER -->
+      <footer id="contact" class="bg-dark-surface border-t border-dark-outline py-16 sm:py-20 lg:py-24 scroll-zoom-section">
+        <div class="max-w-5xl mx-auto px-gutter-md sm:px-gutter-lg flex flex-col items-center text-center gap-8">
+          <div class="flex flex-col items-center gap-3">
+            <p class="font-label text-label-mono text-violet-accent uppercase tracking-widest">AVAILABLE FOR SELECT PROJECTS</p>
+            <h2 class="font-syne font-extrabold uppercase text-metallic display-3d-footer max-w-2xl">
+              LET&#39;S BUILD SOMETHING INCREDIBLE.
+            </h2>
+            <p class="font-headline text-title-md text-dark-on-surface-variant max-w-xl">
+              Tell Me About Your Next Build.
+            </p>
+          </div>
+
+          <!-- Visitor Inquiry Form -->
+          <div class="w-full max-w-2xl rounded-3xl border border-dark-outline bg-dark-surface-container p-5 sm:p-8 text-left">
+            <form id="visitor-inquiry-form" class="flex flex-col gap-5" novalidate>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="flex flex-col gap-2">
+                  <label for="inq-name" class="font-label text-label-mono text-dark-on-surface-variant uppercase tracking-wider">YOUR NAME</label>
+                  <input id="inq-name" name="name" type="text" required autocomplete="name" aria-describedby="inq-form-status" placeholder="Alex Morgan" class="inquiry-field w-full rounded-xl border border-dark-outline bg-dark-surface px-4 py-3 text-body-md text-dark-on-surface placeholder:text-dark-on-surface-variant/60">
+                </div>
+                <div class="flex flex-col gap-2">
+                  <label for="inq-email" class="font-label text-label-mono text-dark-on-surface-variant uppercase tracking-wider">EMAIL ADDRESS</label>
+                  <input id="inq-email" name="email" type="email" required autocomplete="email" aria-describedby="inq-form-status" placeholder="alex@company.com" class="inquiry-field w-full rounded-xl border border-dark-outline bg-dark-surface px-4 py-3 text-body-md text-dark-on-surface placeholder:text-dark-on-surface-variant/60">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="flex flex-col gap-2">
+                  <label for="inq-scope" class="font-label text-label-mono text-dark-on-surface-variant uppercase tracking-wider">PROJECT TYPE</label>
+                  <select id="inq-scope" name="scope" class="inquiry-field w-full rounded-xl border border-dark-outline bg-dark-surface px-4 py-3 text-body-md text-dark-on-surface">
+                    <option value="Brand Identity &amp; Logo">Brand Identity &amp; Logo</option>
+                    <option value="UI/UX &amp; Mobile App">UI/UX &amp; Mobile App</option>
+                    <option value="Motion &amp; 3D Video">Motion &amp; 3D Video</option>
+                    <option value="Enterprise Systems">Enterprise Systems</option>
+                    <option value="Packaging &amp; AI Workflows">Packaging &amp; AI Workflows</option>
+                  </select>
+                </div>
+                <div class="flex flex-col gap-2">
+                  <label for="inq-timeline" class="font-label text-label-mono text-dark-on-surface-variant uppercase tracking-wider">TIMELINE</label>
+                  <select id="inq-timeline" name="timeline" class="inquiry-field w-full rounded-xl border border-dark-outline bg-dark-surface px-4 py-3 text-body-md text-dark-on-surface">
+                    <option value="Flexible / Exploring">Flexible / Exploring</option>
+                    <option value="2–4 Weeks">2–4 Weeks</option>
+                    <option value="1–2 Months">1–2 Months</option>
+                    <option value="Ongoing Retainer">Ongoing Retainer</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-2">
+                <label for="inq-brief" class="font-label text-label-mono text-dark-on-surface-variant uppercase tracking-wider">PROJECT BRIEF</label>
+                <textarea id="inq-brief" name="brief" rows="4" required aria-describedby="inq-form-status" placeholder="Share your goals, deliverables, or reference links..." class="inquiry-field w-full rounded-xl border border-dark-outline bg-dark-surface px-4 py-3 text-body-md text-dark-on-surface placeholder:text-dark-on-surface-variant/60 resize-y"></textarea>
+              </div>
+
+              <p id="inq-form-status" role="status" aria-live="polite" class="hidden text-body-md text-violet-accent"></p>
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-1">
+                <span class="font-label text-label-mono text-dark-on-surface-variant uppercase">REPLIES WITHIN 24 HOURS</span>
+                <button type="submit" class="btn-violet-glow inline-flex items-center justify-center gap-2 rounded-full px-8 py-3.5 font-label text-label-mono text-dark-on-surface uppercase tracking-widest transition-all duration-300 w-full sm:w-auto">
+                  <span>SEND INQUIRY</span>
+                  <span aria-hidden="true">↗</span>
+                </button>
+              </div>
+            </form>
+
+            <div id="visitor-inquiry-success" class="hidden flex-col items-center text-center gap-4 py-6">
+              <span class="inline-flex items-center justify-center w-12 h-12 rounded-full border border-dark-outline bg-dark-surface text-violet-accent">
+                <span class="material-symbols-outlined text-title-md">check_circle</span>
+              </span>
+              <div>
+                <p class="font-label text-label-mono text-violet-accent uppercase tracking-widest mb-1">INQUIRY RECEIVED</p>
+                <h3 id="inq-success-title" class="font-headline text-headline-md text-dark-on-surface">Thanks for reaching out!</h3>
+                <p class="text-body-md text-dark-on-surface-variant mt-1">Chinmay will review your brief and follow up shortly.</p>
+              </div>
+              <button id="inq-reset-btn" type="button" class="btn-outline-violet rounded-full border border-dark-outline bg-dark-surface px-6 py-2.5 font-label text-label-mono text-dark-on-surface uppercase tracking-widest transition-colors">
+                SEND ANOTHER MESSAGE
+              </button>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-4 pt-2 w-full">
+            <a href="https://wa.me/919588812921" target="_blank" rel="noopener noreferrer" class="btn-violet-glow inline-flex items-center justify-center gap-2 rounded-full px-7 sm:px-8 py-3.5 font-label text-label-mono text-dark-on-surface uppercase tracking-widest transition-all duration-300 w-full sm:w-auto">
+              <span>WHATSAPP +91 9588812921</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a href="mailto:chinmaymandawat25@gmail.com" class="btn-outline-violet inline-flex items-center justify-center rounded-full border border-dark-outline bg-dark-surface-container px-7 py-3.5 font-label text-label-mono text-dark-on-surface uppercase tracking-widest transition-colors">
+              EMAIL
+            </a>
+            <a href="https://behance.net/chinmaymandawat25" target="_blank" rel="noopener noreferrer" class="btn-outline-violet inline-flex items-center justify-center rounded-full border border-dark-outline bg-dark-surface-container px-7 py-3.5 font-label text-label-mono text-dark-on-surface uppercase tracking-widest transition-colors">
+              BEHANCE
+            </a>
+            <a href="https://linkedin.com/in/chinmay-mandawat-b46229200" target="_blank" rel="noopener noreferrer" class="btn-outline-violet inline-flex items-center justify-center rounded-full border border-dark-outline bg-dark-surface-container px-7 py-3.5 font-label text-label-mono text-dark-on-surface uppercase tracking-widest transition-colors">
+              LINKEDIN
+            </a>
+          </div>
+
+          <div class="w-full pt-8 border-t border-dark-outline flex flex-col sm:flex-row items-center justify-between gap-4">
+            <span class="font-label text-label-mono text-dark-on-surface-variant uppercase">© 2026 CHINMAY MANDAWAT</span>
+            <span class="font-label text-label-mono text-dark-on-surface-variant uppercase">BRAND • UI/UX • MOTION • SYSTEMS</span>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <!-- PROJECT DETAIL MODAL -->
+    <dialog id="project-modal" aria-labelledby="pm-title" class="m-auto w-[calc(100%-2rem)] max-w-xl max-h-[90dvh] overflow-y-auto rounded-3xl border border-dark-outline bg-dark-surface-container text-dark-on-surface p-6 sm:p-8 backdrop:bg-black/80 backdrop:backdrop-blur-sm">
+      <div class="flex items-start justify-between gap-4 border-b border-dark-outline pb-4 mb-6">
+        <div>
+          <p id="pm-cat" class="font-label text-label-mono text-violet-accent uppercase mb-1">01 // ENTERPRISE</p>
+          <h3 id="pm-title" class="font-syne font-extrabold text-headline-md text-dark-on-surface">Enterprise Change &amp; Enablement Visual System</h3>
+        </div>
+        <button id="pm-close" type="button" aria-label="Close modal" class="btn-outline-violet inline-flex items-center justify-center w-10 h-10 rounded-full border border-dark-outline text-dark-on-surface">
+          <span class="material-symbols-outlined text-title-md">close</span>
+        </button>
+      </div>
+      <img id="pm-image" src="assets/images/dell-bags-cases-cover.jpg" alt="" width="1600" height="900" class="w-full h-52 sm:h-64 object-cover rounded-2xl border border-dark-outline mb-6">
+      <p id="pm-desc" class="text-body-md text-dark-on-surface-variant mb-6">Built a modular visual language, executive playbook suite, and workflow system to simplify complex global software rollouts.</p>
+      <div class="rounded-2xl border border-dark-outline bg-dark-surface p-4 mb-6">
+        <p class="font-label text-label-mono text-violet-accent uppercase mb-1">IMPACT</p>
+        <p id="pm-impact" class="text-body-md text-dark-on-surface">Cut rollout support tickets by 38% and achieved 91% stakeholder clarity across leadership reviews.</p>
+      </div>
+      <div class="flex items-center justify-end gap-3">
+        <a href="https://behance.net/chinmaymandawat25" target="_blank" rel="noopener noreferrer" class="btn-violet-glow rounded-full px-6 py-2.5 font-label text-label-mono text-dark-on-surface uppercase">VIEW ON BEHANCE ↗</a>
+      </div>
+    </dialog>
+
+  </div>
+  <script src="assets/js/main.js" defer></script>
+
+
+<superhuman-go-underline-card data-grammarly-shadow-root="true" class="gr_no_print" style="visibility: visible !important; --rem: 16;"></superhuman-go-underline-card></body></html>
